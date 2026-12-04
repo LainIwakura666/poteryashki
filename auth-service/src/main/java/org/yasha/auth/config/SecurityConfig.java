@@ -31,7 +31,8 @@ public class SecurityConfig {
                                 "/api/auth/register",
                                 "/api/auth/login",
                                 "/api/auth/refresh",
-                                "/api/auth/logout"
+                                "/api/auth/logout",
+                                "/internal/**"
                         ).permitAll()
                         .anyRequest().authenticated()
                 )
